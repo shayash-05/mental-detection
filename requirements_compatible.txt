@@ -1,0 +1,43 @@
+# Compatible Requirements for Python 3.14+
+# Alternative dependencies that work with newer Python versions
+
+# Core Dependencies
+numpy>=1.21.0
+pandas>=1.3.0
+scikit-learn>=1.0.0
+
+# Deep Learning - Using TensorFlow nightly or CPU-only version
+# For Python 3.13+, you may need to use nightly builds or wait for official support
+# Option 1: Try TensorFlow CPU (usually has better compatibility)
+# tensorflow-cpu>=2.16.0
+
+# Option 2: Use PyTorch as alternative (supports Python 3.14)
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# Audio Processing
+librosa>=0.9.0
+soundfile>=0.10.0
+
+# Image Processing
+opencv-python>=4.6.0
+Pillow>=9.0.0
+
+# Web Framework
+Flask>=2.2.0
+Werkzeug>=2.2.0
+
+# Data Collection
+tweepy>=4.12.0
+requests>=2.28.0
+
+# Visualization
+matplotlib>=3.5.0
+seaborn>=0.12.0
+
+# Utilities
+python-dotenv>=0.20.0
+tqdm>=4.64.0
+
+

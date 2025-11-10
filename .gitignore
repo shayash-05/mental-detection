@@ -1,0 +1,84 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Models
+*.h5
+*.pkl
+*.pth
+*.pt
+models/*.h5
+models/*.pkl
+
+# Data
+data/
+*.csv
+*.json
+!**/sample_text_data.json
+
+# Dataset Archives (large files - don't commit)
+archive (2)/
+archive (3)/
+archive (4)/
+archive (2).zip
+archive (3).zip
+archive (4).zip
+
+# Audio files
+**/*.wav
+
+# Image files (already covered but be explicit)
+**/*.jpg
+**/*.jpeg
+**/*.png
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Environment
+.env
+.env.local
+
+# Uploads
+mental_health_ai/web_app/uploads/*
+!mental_health_ai/web_app/uploads/.gitkeep
+
+# Results
+results/
+*.png
+*.jpg
+*.jpeg
+

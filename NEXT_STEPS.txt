@@ -1,0 +1,67 @@
+================================================================================
+WHAT TO DO AFTER install_with_python311.bat
+================================================================================
+
+STEP 1: Verify Setup
+--------------------
+py -3.11 check_setup.py
+
+This checks if everything is installed correctly.
+
+
+STEP 2: Test Datasets
+---------------------
+py -3.11 test_datasets.py
+
+This verifies that all three datasets can be loaded:
+- Archive (2) - Text data
+- Archive (3) - Audio data  
+- Archive (4) - Image data
+
+
+STEP 3: Train Models
+--------------------
+Train all models:
+  py -3.11 mental_health_ai/train.py --model all
+
+Or train individually:
+  py -3.11 mental_health_ai/train.py --model text
+  py -3.11 mental_health_ai/train.py --model audio
+  py -3.11 mental_health_ai/train.py --model image
+
+NOTE: Training may take a long time. Start with text model (fastest).
+
+
+STEP 4: Start Web Application
+------------------------------
+py -3.11 mental_health_ai/web_app/app.py
+
+Then open browser: http://localhost:5000
+
+
+QUICK REFERENCE
+---------------
+Always use: py -3.11 (instead of python)
+
+Check setup:     py -3.11 check_setup.py
+Test datasets:   py -3.11 test_datasets.py
+Train models:    py -3.11 mental_health_ai/train.py --model all
+Run web app:     py -3.11 mental_health_ai/web_app/app.py
+Dataset info:    py -3.11 -m mental_health_ai.utils.dataset_info
+
+
+TROUBLESHOOTING
+---------------
+- Models not found? Train them first!
+- Web app errors? Make sure models are trained!
+- Out of memory? Train models one at a time!
+
+
+SEE ALSO
+--------
+- AFTER_SETUP.md - Detailed guide
+- README.md - Project overview
+- FIX_PYTHON314.md - Python version issues
+
+================================================================================
+
