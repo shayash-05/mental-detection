@@ -241,3 +241,4 @@ For questions or issues, please refer to the project documentation or create an 
 
 **Remember**: This tool is for early detection and awareness. Always consult with mental health professionals for diagnosis and treatment.
 
+"# mental-detection" 
